@@ -1,0 +1,18 @@
+{
+  "Group": "dev.ribica",
+  "Name": "PingSpoofer",
+  "Version": "0.1.0",
+  "Description": "Modify ping of online players",
+  "Authors": [
+    {
+      "Name": "musava_ribica",
+      "Url": "http://github.com/IamMusavaRibica"
+    }
+  ],
+  "Website": "http://github.com/IamMusavaRibica/Hytale-PingSpoofer",
+  "ServerVersion": "*",
+  "Dependencies": {},
+  "OptionalDependencies": {},
+  "DisabledByDefault": false,
+  "Main": "dev.ribica.pingspoofer.FakePingPlugin"
+}
